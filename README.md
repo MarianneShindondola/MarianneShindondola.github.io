@@ -1,4 +1,4 @@
-# **Marianne KI Shindondola**
+
 ## About Me 
 Welcome, and thank you for stopping by! I'm Marianne, an economics student at the University of Namibia who loves asking why economies behave the way they do, then digging into the data to find out. I'm building a career in economic research, and this is where I share my projects, writing and ideas. Have a look around, and please get in touch if you'd like to chat.
 ## Research and Writing Samples
